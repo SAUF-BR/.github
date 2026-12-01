@@ -52,7 +52,7 @@ O **SAUF.BR** junta tudo isso numa visão só por curso, **sempre com a fonte e 
     </td>
     <td align="center" width="33%">
       <h3>⭐ Assinante</h3>
-      <sub>Basic · Plus · Premium</sub><br/><br/>
+      <sub>Basic · Plus </sub><br/><br/>
       <div align="left">
         → Busca por cursos<br/>
         → Busca por universidades<br/>
