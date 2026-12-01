@@ -33,9 +33,7 @@ O **SAUF.BR** junta tudo isso numa visão só por curso, **sempre com a fonte e 
       <div align="left">
         → Busca por cursos<br/>
         → Busca por universidades<br/>
-        → Teste vocacional<br/>
         → Calendário<br/>
-        → Lista de favoritos<br/>
       </div>
     </td>
     <td align="center" width="33%">
@@ -44,10 +42,9 @@ O **SAUF.BR** junta tudo isso numa visão só por curso, **sempre com a fonte e 
       <div align="left">
         → Busca por cursos<br/>
         → Busca por universidades<br/>
-        → Teste vocacional<br/>
         → Calendário<br/>
-        → Lista de favoritos<br/>
-        ★ Simulados do ENEM<br/>
+        ★ Teste vocacional<br/>
+        ★ Lista de favoritos
       </div>
     </td>
     <td align="center" width="33%">
@@ -59,7 +56,7 @@ O **SAUF.BR** junta tudo isso numa visão só por curso, **sempre com a fonte e 
         → Teste vocacional<br/>
         → Calendário<br/>
         → Lista de favoritos<br/>
-        → Simulados do ENEM<br/>
+        ★ Simulados do ENEM<br/>
         ★ Ranking de usuários<br/>
         ★ Cronômetro de estudo<br/>
         ★ Meu acompanhamento
