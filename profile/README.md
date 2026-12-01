@@ -30,26 +30,40 @@ O **SAUF.BR** junta tudo isso numa visão só por curso, **sempre com a fonte e 
     <td align="center" width="33%">
       <h3>🧭 Visitante</h3>
       <sub>sem login</sub><br/><br/>
-      Cursos e universidades<br/>
-      Nota MEC e corte do Sisu<br/>
-      Formas de ingresso<br/>
-      Calendário de vestibulares
+      <div align="left">
+        → Busca por cursos<br/>
+        → Busca por universidades<br/>
+        → Teste vocacional<br/>
+        → Calendário<br/>
+        → Lista de favoritos<br/>
+      </div>
     </td>
     <td align="center" width="33%">
       <h3>👤 Logado</h3>
       <sub>conta gratuita</sub><br/><br/>
-      Perfil com cidade e UF<br/>
-      Favoritos<br/>
-      Notificações de prazo<br/>
-      Teste vocacional
+      <div align="left">
+        → Busca por cursos<br/>
+        → Busca por universidades<br/>
+        → Teste vocacional<br/>
+        → Calendário<br/>
+        → Lista de favoritos<br/>
+        ★ Simulados do ENEM<br/>
+      </div>
     </td>
     <td align="center" width="33%">
       <h3>⭐ Assinante</h3>
       <sub>Basic · Plus · Premium</sub><br/><br/>
-      Simulados do ENEM<br/>
-      Simulados de vestibulares<br/>
-      Acompanhamento<br/>
-      Cronômetro
+      <div align="left">
+        → Busca por cursos<br/>
+        → Busca por universidades<br/>
+        → Teste vocacional<br/>
+        → Calendário<br/>
+        → Lista de favoritos<br/>
+        → Simulados do ENEM<br/>
+        ★ Ranking de usuários<br/>
+        ★ Cronômetro de estudo<br/>
+        ★ Meu acompanhamento
+    </div>
     </td>
   </tr>
 </table>
