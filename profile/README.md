@@ -17,6 +17,8 @@ Plataforma de orientação acadêmica para quem vai entrar no ensino superior br
 
 ---
 
+Acesse por aqui: https://www.saufbr.com.br/
+
 ## 🎯 O problema
 
 Escolher um curso exige abrir dezenas de abas. A informação está espalhada entre o site de cada universidade, o **Censo da Educação Superior (INEP)**, o **IGC** e o **Sisu (MEC)**, e essas fontes nem sempre concordam entre si. Foram **4,81 milhões** de inscritos no Enem 2025, escolhendo entre **45.772 cursos** de **2.561 instituições** (Censo 2024).
